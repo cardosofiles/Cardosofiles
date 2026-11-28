@@ -24,7 +24,7 @@ Crio aplicações web prontas para produção com foco em APIs seguras, UX moder
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://e.commerce.cardosofiles.com.br/">
+      <a href="https://hardcore.cardosofiles.com.br/">
         <img width="100%" src="assets/hardcore.jpg" alt="Ecommerce Hero Page" />
       </a>
     </td>
