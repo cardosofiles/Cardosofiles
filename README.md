@@ -34,8 +34,8 @@ Crio aplicações web prontas para produção com foco em APIs seguras, UX moder
       </a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://estudio.cardosofiles.com.br/">
-        <img width="100%" src="assets/pilates.png" alt="Pilates Hero Page" />
+      <a href="https://coreflow.cardosofiles.com.br/">
+        <img width="100%" src="assets/coreflow.png" alt="Pilates Hero Page" />
       </a>
     </td>
   </tr>
