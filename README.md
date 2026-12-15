@@ -30,7 +30,7 @@ Crio aplicações web prontas para produção com foco em APIs seguras, UX moder
     </td>
     <td width="33%" valign="top">
       <a href="https://www.cardosofiles.com.br/pt">
-        <img width="100%" src="assets/portfolio.png" alt="Portfolio Hero Page" />
+        <img width="100%" src="assets/cardosofiles-app.png" alt="Portfolio Hero Page" />
       </a>
     </td>
     <td width="33%" valign="top">
